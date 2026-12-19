@@ -31,10 +31,10 @@ Vajuta **Save macros**, et muudatused rakendada ja salvestada. Seaded jäävad a
 
 | Nupp | GPIO | Vaikimisi |
 | --- | --- | --- |
-| 1 | 2 | a |
-| 2 | 4 | b |
-| 3 | 10 | c |
-| 4 | 8 | d |
+| 1 | 8 | a |
+| 2 | 10 | b |
+| 3 | 4 | c |
+| 4 | 2 | d |
 
 Nupu indikaator vilgub füüsilise nupuvajutuse korral. Kui MacroPadi enda aken on aktiivne, kuvatakse nupuvajutus, kuid klahvikombinatsiooni ei saadeta. Testimiseks ava Notepad või muu tavaline rakendus, klõpsa selle aknas ja vajuta füüsilisi nuppe.
 
